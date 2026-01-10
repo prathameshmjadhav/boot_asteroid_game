@@ -31,25 +31,6 @@ def main():
 
 
     while True:
-        """log_state()
-        for event in pygame.event.get():
-            if event.type == pygame.QUIT:
-                return
-        screen.fill("black")
-        dt = clock.tick(60) / 1000
-        # print(dt)
-        updatable.update(dt)
-        for player in drawable:
-            player.draw(screen)
-            for asteroid in asteroids:
-                if asteroid.collides_with(player):           
-                    log_event("player_hit")  
-                    print("Game over!")
-                    # sys.exit()
- 
-         
-        pygame.display.flip() """""
-        
         log_state()
 
         for event in pygame.event.get():
